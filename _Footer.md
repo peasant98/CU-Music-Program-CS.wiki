@@ -1,0 +1,1 @@
+Currently, I am at the first version of the CU CS Music Program. The final goal is to be able to imitate famous composers like Mozart or Verdi.
